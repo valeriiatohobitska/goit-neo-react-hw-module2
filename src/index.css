@@ -1,0 +1,82 @@
+:root {
+  --bg: #f5ede2;
+  --bg-accent: #eadbc8;
+  --surface: rgba(255, 255, 255, 0.78);
+  --card-bg: rgba(255, 252, 247, 0.94);
+  --card-border: rgba(118, 84, 55, 0.16);
+  --text-color: #534336;
+  --text-soft: #7a6858;
+  --heading-color: #2c2119;
+  --accent: #8d5e2f;
+  --accent-strong: #6e451e;
+  --button-bg: #2c2119;
+  --button-text: #fffdf8;
+  --shadow: 0 24px 70px rgba(90, 58, 33, 0.16),
+    0 10px 24px rgba(90, 58, 33, 0.08);
+
+  --sans: "Trebuchet MS", "Segoe UI", sans-serif;
+  --heading: Georgia, "Times New Roman", serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/1.5 var(--sans);
+  letter-spacing: 0.01em;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    font-size: 16px;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--text-color);
+  background: radial-gradient(
+      circle at top left,
+      rgba(255, 255, 255, 0.95),
+      transparent 34%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(205, 170, 126, 0.22),
+      transparent 26%
+    ),
+    linear-gradient(135deg, var(--bg), var(--bg-accent));
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  color: var(--heading-color);
+  font-weight: 700;
+}
+
+h1 {
+  margin: 0;
+}
+
+h2 {
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+}
